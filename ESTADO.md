@@ -2,9 +2,11 @@
 
 > Punto de entrada para retomar el trabajo en otra sesion o en otra PC.
 > Ultima actualizacion: **2026-12-17** (datos hasta nov-2026). Siguiente tarea: **diciembre 2026** cuando lo publique Hacienda (seccion 5).
-> Pendiente: `output/indice_macro.csv` sigue hasta ago-2026: `control_calidad.py` da 1 ALERTA por el salto de
-> `org_internacionales_usd` en nov-2026 (138 -> 809 M USD, persiste en dic; dato del balance del BCRA). El indice
-> llega a sep-2026 (oct/nov sin el 60% de variables), asi que no lo afecta. Las cifras de las secciones 1-2 son de ago-2026.
+> **Indice sep-2026** (cifras del NB03): **+0,02** (rango −0,08 a +0,35, signo NO concluyente; hace 12 meses +0,20) ·
+> sin fiscal −0,05 · vs meta 10% −0,22 · cambio en 12 meses −0,18 (−0,30 a −0,03). Milei −0,27 (sin fiscal −0,35).
+> Guardado en `output/indice_macro.csv` (2004-01 a 2026-09) el 2026-12-17; revisiones de meses previos ≤ 0,025.
+> Alerta justificada por el usuario: salto de `org_internacionales_usd` en nov-2026 (138 → 809 M USD, persiste en
+> dic; dato del balance del BCRA). Oct/nov sin indice (menos del 60% de variables). Las tablas de abajo siguen en ago-2026.
 
 El repo tiene dos productos:
 1. **Analisis fiscal** (notebooks 01-02): ajuste del Sector Publico Nacional en pesos constantes.
@@ -19,7 +21,7 @@ El repo tiene dos productos:
 | IPC (deflactor) | hasta noviembre 2026 → base de todos los valores reales: **nov-2026** (IPC 12.980,678; nov tomado del CSV del INDEC porque la API de datos.gob.ar no lo tenia) |
 | Notebook 02 | Verificado en Colab (2026-09-22): 0 errores, ZIP = Excel 11 hojas + 7 PNG |
 | Notebook 03 (indice macro) | **v9, metodologia congelada**; con rango de sensibilidad. Verificado en Colab (2026-10-06): identico a local en las 8 hojas; control de calidad 0 ALERTAS. ZIP = Excel 8 hojas + 4 PNG |
-| Indice publicado | `output/indice_macro.csv` (2004-01 a 2026-08), lo actualiza `control_calidad.py --guardar` |
+| Indice publicado | `output/indice_macro.csv` (2004-01 a 2026-09), lo actualiza `control_calidad.py --guardar` |
 | Series macro externas | `data/reference/macro_mensual.csv`: 36 columnas (28 descargadas + 4 de reservas netas + 4 de la AIF historica 2003-2015), 2003 a dic-2026 (actualizado 2026-12-17); pasivos del BCRA a mano en `reservas_pasivos_manual.csv` |
 | Validacion vs Hacienda | Primario 2024 = 10,41 B y 2025 = 11,77 B nominales (0% dif.); financiero 1,76 / 1,45 B |
 | Repo | Autocontenido: fuentes crudas en `data/raw/`, `consolidate.py` reproduce los CSV byte a byte |
