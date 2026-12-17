@@ -31112,3 +31112,1403 @@
 2026-09-01,2026,9,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_general,19565178.700000003,Septiembre 26.xlsx
 2026-09-01,2026,9,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_general,977173.4000000006,Septiembre 26.xlsx
 2026-09-01,2026,9,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_general,3680594.1000000006,Septiembre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,inst_seg_social,3036657.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,inst_seg_social,10910000.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,inst_seg_social,23033765.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,inst_seg_social,43809806.99999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,inst_seg_social,72071.40000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,inst_seg_social,991115.1000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,inst_seg_social,894643.8999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,inst_seg_social,753993.8999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,inst_seg_social,140650.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,inst_seg_social,57007899.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,inst_seg_social,12806844.799999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,inst_seg_social,170166.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,inst_seg_social,170166.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,inst_seg_social,-2972795.700000018,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,inst_seg_social,70879554.60000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,inst_seg_social,13946657.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,inst_seg_social,67906758.89999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,inst_seg_social,4965.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,inst_seg_social,-2977761.200000018,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,inst_seg_social,70884520.10000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,inst_seg_social,67906758.89999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,inst_seg_social,4965.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,inst_seg_social,80291333.60000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,inst_seg_social,80291333.60000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,inst_seg_social,1562082.5999999791,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,inst_seg_social,81853416.19999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,inst_seg_social,1562082.5999999791,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,inst_seg_social,9406813.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,org_descentralizados,109.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,org_descentralizados,222497.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,org_descentralizados,24810.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,org_descentralizados,2134602.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,org_descentralizados,122427.59999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,org_descentralizados,6113.599999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,org_descentralizados,5386.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,org_descentralizados,2910.2000000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,org_descentralizados,41.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,org_descentralizados,2933.7000000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,org_descentralizados,1235812.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,org_descentralizados,78919.09999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,org_descentralizados,1405979.4000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,org_descentralizados,5402.799999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,org_descentralizados,3004185.6999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,org_descentralizados,2265170.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,org_descentralizados,738973.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,org_descentralizados,4712.400000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,org_descentralizados,440.90000000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,org_descentralizados,126878.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,org_descentralizados,25209.499999999996,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,org_descentralizados,25.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,org_descentralizados,25234.999999999996,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,org_descentralizados,-321606.8999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,org_descentralizados,3170588.6999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,org_descentralizados,875.3999999999987,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,org_descentralizados,2382019.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,org_descentralizados,2848981.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,org_descentralizados,499428.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,org_descentralizados,9065.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,org_descentralizados,3678.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,org_descentralizados,2933.7000000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,org_descentralizados,-832158.8999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,org_descentralizados,3682016.0999999996,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,org_descentralizados,2849857.1999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,org_descentralizados,511427.39999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,org_descentralizados,3815753.6999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,org_descentralizados,3813951.4999999995,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,org_descentralizados,1417924.6999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,org_descentralizados,5231876.199999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,org_descentralizados,1416122.4999999995,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,org_descentralizados,133737.59999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,pami_fdos_otros,2118346.5999999996,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,pami_fdos_otros,3.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,pami_fdos_otros,76496.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,pami_fdos_otros,128130.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,pami_fdos_otros,4579914.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,pami_fdos_otros,497581.99999999994,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,1739471.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,pami_fdos_otros,833.8999999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,pami_fdos_otros,267310.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,pami_fdos_otros,7867.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,pami_fdos_otros,7507.200000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,pami_fdos_otros,3354.2999999999997,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,pami_fdos_otros,4578945.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,pami_fdos_otros,6590234.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,pami_fdos_otros,1364607.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,pami_fdos_otros,1771602.9000000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,pami_fdos_otros,4233023.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,pami_fdos_otros,2683171.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,pami_fdos_otros,1542345.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,pami_fdos_otros,29651.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,pami_fdos_otros,13664.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,pami_fdos_otros,10092351.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,pami_fdos_otros,412659.49999999994,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,pami_fdos_otros,416013.79999999993,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,2692428.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,pami_fdos_otros,-1042181.8000000045,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,pami_fdos_otros,17598289.200000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,pami_fdos_otros,9491.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,pami_fdos_otros,6902892.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,pami_fdos_otros,16556107.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,pami_fdos_otros,1236333.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,pami_fdos_otros,434003.80000000005,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,pami_fdos_otros,166693.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,pami_fdos_otros,-2703027.8000000063,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,pami_fdos_otros,19268626.300000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,pami_fdos_otros,16565598.499999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,pami_fdos_otros,1670337.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,19567620.100000005,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,19545836.500000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,pami_fdos_otros,3922654.599999994,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,23468491.099999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,pami_fdos_otros,3900870.9999999925,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,pami_fdos_otros,298993.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,rec_afectados,4251809.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,rec_afectados,2374.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,rec_afectados,11606.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,rec_afectados,126756.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,rec_afectados,84519.79999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,rec_afectados,21171.800000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,rec_afectados,1642.8000000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,rec_afectados,8.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,rec_afectados,13882.699999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,rec_afectados,3572119.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,rec_afectados,5198.200000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,rec_afectados,1307434.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,rec_afectados,6651.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,rec_afectados,2432190.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,rec_afectados,2001948.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,rec_afectados,430233.60000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,rec_afectados,1642.8000000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,rec_afectados,3327130.0000000005,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,rec_afectados,2035.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,rec_afectados,1040776.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,rec_afectados,201094.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,rec_afectados,3.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,rec_afectados,214980.40000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,rec_afectados,-2192489.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,rec_afectados,7212685.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,rec_afectados,2247.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,rec_afectados,4265790.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,rec_afectados,5020195.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,rec_afectados,149783.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,rec_afectados,72309.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,rec_afectados,51138.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,rec_afectados,-2412335.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,rec_afectados,7434778.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,rec_afectados,5022443.100000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,rec_afectados,222093.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,rec_afectados,7636826.800000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,rec_afectados,7636826.800000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,rec_afectados,1651406.8000000007,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,rec_afectados,9288233.600000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,rec_afectados,1651406.8000000007,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,rec_afectados,202047.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,tesoro_nacional,131250.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,tesoro_nacional,37500.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,tesoro_nacional,236.89999999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,tesoro_nacional,27050.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,tesoro_nacional,6762.90000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,tesoro_nacional,646.9000000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,tesoro_nacional,78.69999999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,tesoro_nacional,273428.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,tesoro_nacional,748701.1000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,tesoro_nacional,48879538.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,tesoro_nacional,193903.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,tesoro_nacional,1263627.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,tesoro_nacional,11023782.499999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,tesoro_nacional,8827862.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,tesoro_nacional,2195841.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,tesoro_nacional,10721121.100000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,tesoro_nacional,44779.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,tesoro_nacional,8841961.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,tesoro_nacional,1298400.5999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,tesoro_nacional,4626010.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,tesoro_nacional,6673112.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,tesoro_nacional,13091384.599999994,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,tesoro_nacional,37290701.400000006,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,tesoro_nacional,1258935.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,tesoro_nacional,168750.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,tesoro_nacional,50382086.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,tesoro_nacional,200289.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,tesoro_nacional,58898.000000000015,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,tesoro_nacional,52135.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,tesoro_nacional,273428.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,tesoro_nacional,13817703.699999988,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,tesoro_nacional,37823317.60000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,tesoro_nacional,51641021.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,tesoro_nacional,532616.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,tesoro_nacional,55447834.20000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,tesoro_nacional,44727360.00000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,tesoro_nacional,7082411.29999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,tesoro_nacional,51809771.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,tesoro_nacional,-3638062.9000000134,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,tesoro_nacional,17624516.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_adm_nacional,7288466.899999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_adm_nacional,133733.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_adm_nacional,222497.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_adm_nacional,73917.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_adm_nacional,13044602.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_adm_nacional,249420.59999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_adm_nacional,117683.79999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,total_adm_nacional,33321.50000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_adm_nacional,5199.900000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,total_adm_nacional,128.29999999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,total_adm_nacional,276362.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,total_adm_nacional,762583.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_adm_nacional,76721235.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_adm_nacional,43893924.29999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_adm_nacional,2979389.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_adm_nacional,2266796.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_adm_nacional,17354802.399999995,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_adm_nacional,13848975.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_adm_nacional,3505698.9000000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_adm_nacional,10727476.300000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_adm_nacional,60335029.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_adm_nacional,47255.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_adm_nacional,22816461.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_adm_nacional,1694870.9999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_adm_nacional,4626039.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_adm_nacional,7083494.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_adm_nacional,7604492.199999975,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_adm_nacional,118553529.90000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_adm_nacional,1262058.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_adm_nacional,20763216.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_adm_nacional,126158022.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_adm_nacional,854467.7999999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_adm_nacional,140272.90000000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_adm_nacional,106951.40000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_adm_nacional,276362.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_adm_nacional,7595447.799999969,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_adm_nacional,119824632.70000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_adm_nacional,127420080.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_adm_nacional,1271102.7999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_adm_nacional,147191748.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_adm_nacional,136469471.90000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_adm_nacional,11713825.399999969,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_adm_nacional,148183297.29999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_adm_nacional,991548.999999966,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_adm_nacional,27367115.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_general,9406813.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_general,133737.59999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_general,298993.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_general,202047.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_general,17624516.6,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_general,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,total_general,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_general,497581.99999999994,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,1739471.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_general,249420.59999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_general,118517.69999999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS,. Otras,subdetalle,total_general,300631.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_general,13067.8,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,total_general,7635.500000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,. RESTO,. Resto,subdetalle,total_general,276362.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,.. OTRAS,.. Otras,subdetalle,total_general,765938.1000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_general,81300180.3,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_general,50484158.49999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_general,4343996.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_general,4038399.7,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_general,21587825.899999995,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_general,16532146.299999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_general,5048044.100000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_general,10757127.800000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_general,60335029.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_general,60920.2,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_general,32908812.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_general,2107530.4999999995,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_general,4626039.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_general,7499508.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,2692428.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_general,6562310.399999971,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_general,136151819.10000002,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_general,1271549.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_general,27666109.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_general,142714129.5,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_general,2090801.1,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_general,574276.7000000001,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_general,273645.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_general,276362.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_general,4892419.999999963,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_general,139093259.00000003,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_general,143985679.0,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_general,2941439.9,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_general,166759368.4,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_general,156015308.40000004,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_general,15636479.999999963,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_general,171651788.39999998,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_general,4892419.999999959,Octubre 26.xlsx
+2026-10-01,2026,10,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_general,27666109.400000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,inst_seg_social,327170.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,inst_seg_social,910000.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,inst_seg_social,2591656.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,inst_seg_social,4493750.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,inst_seg_social,9085.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,inst_seg_social,44616.299999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,inst_seg_social,84083.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,inst_seg_social,68121.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,inst_seg_social,15961.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,inst_seg_social,6027270.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,inst_seg_social,1314586.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,inst_seg_social,9000.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,inst_seg_social,9000.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,inst_seg_social,-295831.2999999989,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,inst_seg_social,7434939.899999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,inst_seg_social,1237170.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,inst_seg_social,7139108.600000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,inst_seg_social,585.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,inst_seg_social,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,inst_seg_social,-296416.3999999985,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,inst_seg_social,7435524.999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,inst_seg_social,7139108.600000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,inst_seg_social,585.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,inst_seg_social,8433182.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,inst_seg_social,8433182.399999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,inst_seg_social,-56902.99999999814,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,inst_seg_social,8376279.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,inst_seg_social,-56902.99999999814,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,inst_seg_social,997657.3999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,org_descentralizados,5.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,org_descentralizados,44035.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,org_descentralizados,76.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,org_descentralizados,274336.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,org_descentralizados,12634.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,org_descentralizados,96.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,org_descentralizados,1525.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,org_descentralizados,385.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,org_descentralizados,226.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,org_descentralizados,142452.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,org_descentralizados,9826.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,org_descentralizados,178619.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,org_descentralizados,26.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,org_descentralizados,335186.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,org_descentralizados,222035.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,org_descentralizados,113150.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,org_descentralizados,1111.6999999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,org_descentralizados,16560.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,org_descentralizados,2243.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,org_descentralizados,2.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,org_descentralizados,2246.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,org_descentralizados,-11888.400000000023,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,org_descentralizados,355446.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,org_descentralizados,72.80000000000291,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,org_descentralizados,318453.5999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,org_descentralizados,343558.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,org_descentralizados,72546.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,org_descentralizados,1525.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,org_descentralizados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,org_descentralizados,226.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,org_descentralizados,-86114.70000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,org_descentralizados,429745.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,org_descentralizados,343631.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,org_descentralizados,74299.09999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,org_descentralizados,429751.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,org_descentralizados,429025.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,org_descentralizados,233059.39999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,org_descentralizados,662084.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,org_descentralizados,232333.59999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,org_descentralizados,5.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,pami_fdos_otros,222340.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,pami_fdos_otros,3336.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,pami_fdos_otros,8131.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,pami_fdos_otros,459867.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,pami_fdos_otros,26015.199999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,232392.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,pami_fdos_otros,12.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,pami_fdos_otros,2897.2000000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,pami_fdos_otros,19.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,pami_fdos_otros,577.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,pami_fdos_otros,212.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,pami_fdos_otros,516179.79999999993,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,pami_fdos_otros,674787.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,pami_fdos_otros,169397.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,pami_fdos_otros,233448.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,pami_fdos_otros,456897.89999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,pami_fdos_otros,271518.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,pami_fdos_otros,184802.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,pami_fdos_otros,680.5999999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,pami_fdos_otros,1066.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,pami_fdos_otros,1067787.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,pami_fdos_otros,55381.799999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,pami_fdos_otros,55594.49999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,327213.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,pami_fdos_otros,-65604.29999999981,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,pami_fdos_otros,1918890.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,pami_fdos_otros,693675.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,pami_fdos_otros,1853286.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,pami_fdos_otros,131766.99999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,pami_fdos_otros,24522.800000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,pami_fdos_otros,21625.600000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,pami_fdos_otros,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,pami_fdos_otros,-221894.09999999986,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,pami_fdos_otros,2075180.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,pami_fdos_otros,1853286.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,pami_fdos_otros,156289.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,2122551.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,2121890.0999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,pami_fdos_otros,425071.30000000075,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,2546961.4000000004,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,pami_fdos_otros,424410.10000000056,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,pami_fdos_otros,47371.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,rec_afectados,448146.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,rec_afectados,1040.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,rec_afectados,14703.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,rec_afectados,298.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,rec_afectados,191.60000000000036,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,rec_afectados,565.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,rec_afectados,51.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,rec_afectados,400481.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,rec_afectados,481.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,rec_afectados,160217.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,rec_afectados,1281.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,rec_afectados,269646.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,rec_afectados,220165.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,rec_afectados,49480.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,rec_afectados,565.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,rec_afectados,355075.10000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,rec_afectados,107389.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,rec_afectados,603.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,rec_afectados,655.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,rec_afectados,-156619.90000000014,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,rec_afectados,733784.9000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,rec_afectados,449186.39999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,rec_afectados,577165.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,rec_afectados,27698.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,rec_afectados,2847.9000000000005,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,rec_afectados,2656.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,rec_afectados,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,rec_afectados,-187166.00000000012,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,rec_afectados,764331.0000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,rec_afectados,577165.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,rec_afectados,30546.100000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,rec_afectados,773579.3000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,rec_afectados,773579.3000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,rec_afectados,252772.09999999974,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,rec_afectados,1026351.3999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,rec_afectados,252772.09999999974,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,rec_afectados,9248.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,tesoro_nacional,92.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,tesoro_nacional,23722.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,tesoro_nacional,590.1000000000058,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,tesoro_nacional,1281.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,tesoro_nacional,92360.69999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,tesoro_nacional,5633935.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,tesoro_nacional,25213.300000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,tesoro_nacional,145435.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,tesoro_nacional,1222400.2000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,tesoro_nacional,944986.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,tesoro_nacional,277413.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,tesoro_nacional,351142.49999999994,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,tesoro_nacional,3878.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,tesoro_nacional,1025310.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,tesoro_nacional,191101.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,tesoro_nacional,489841.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,tesoro_nacional,773303.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,tesoro_nacional,2412074.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,tesoro_nacional,3396480.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,tesoro_nacional,3881.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,tesoro_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,tesoro_nacional,5808555.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,tesoro_nacional,35596.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,tesoro_nacional,8860.200000000006,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,tesoro_nacional,8270.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,tesoro_nacional,1281.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,tesoro_nacional,2370218.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,tesoro_nacional,3442218.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,tesoro_nacional,5812436.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,tesoro_nacional,45738.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,tesoro_nacional,5086422.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,tesoro_nacional,4735280.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,tesoro_nacional,1077156.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,tesoro_nacional,5812436.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,tesoro_nacional,726014.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,tesoro_nacional,1644204.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_adm_nacional,775317.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_adm_nacional,5.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_adm_nacional,44035.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_adm_nacional,1116.6999999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_adm_nacional,1184336.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_adm_nacional,27430.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_adm_nacional,24117.600000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,total_adm_nacional,2307.5000000000064,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_adm_nacional,951.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,total_adm_nacional,1508.6000000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,total_adm_nacional,92412.09999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_adm_nacional,8768524.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_adm_nacional,4504058.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_adm_nacional,373135.60000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_adm_nacional,191358.99999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_adm_nacional,1911316.0000000002,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_adm_nacional,1455309.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_adm_nacional,456006.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_adm_nacional,352820.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_adm_nacional,6382345.199999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_adm_nacional,3878.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_adm_nacional,2463845.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_adm_nacional,202948.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_adm_nacional,489844.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_adm_nacional,785205.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_adm_nacional,1947735.3000000012,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_adm_nacional,11920651.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_adm_nacional,3954.300000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_adm_nacional,2004810.7999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_adm_nacional,13868386.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_adm_nacional,136426.19999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_adm_nacional,13233.900000000005,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_adm_nacional,10926.400000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_adm_nacional,1508.6000000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_adm_nacional,1800520.9000000015,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_adm_nacional,12071820.299999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_adm_nacional,13872341.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_adm_nacional,151168.69999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_adm_nacional,14722935.299999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_adm_nacional,14371066.999999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_adm_nacional,1506085.0000000014,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_adm_nacional,15877152.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_adm_nacional,1154216.7000000016,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_adm_nacional,2651115.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_general,997657.3999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_general,5.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_general,47371.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_general,9248.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_general,1644204.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_general,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,total_general,0.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_general,26015.199999999997,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,232392.2,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_general,27430.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_general,24129.9,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS,. Otras,subdetalle,total_general,5204.700000000006,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_general,971.1999999999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,total_general,577.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,. RESTO,. Resto,subdetalle,total_general,1508.6000000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,.. OTRAS,.. Otras,subdetalle,total_general,92624.79999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_general,9284704.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_general,5178845.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_general,542532.6000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_general,424807.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_general,2368213.9000000004,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_general,1726828.1,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_general,640808.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_general,353500.69999999995,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_general,6382345.199999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_general,4944.7,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_general,3531633.8,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_general,258330.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_general,489844.3,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_general,840799.6,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,327213.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_general,1882131.0000000014,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_general,13839542.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_general,3954.300000000003,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_general,2698486.0999999996,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_general,15721673.0,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_general,268193.19999999995,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_general,37756.70000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_general,32552.000000000004,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_general,1508.6000000000001,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_general,1578626.8000000017,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_general,14147000.499999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_general,15725627.299999999,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_general,307458.5,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_general,16845486.599999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_general,16492957.099999998,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_general,1931156.3000000021,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_general,18424113.4,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_general,1578626.8000000021,Octubre 26.xlsx
+2026-10-01,2026,10,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_general,2698486.1,Octubre 26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,inst_seg_social,3348681.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,inst_seg_social,12460000.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,inst_seg_social,25498459.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,inst_seg_social,48254733.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,inst_seg_social,79288.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,inst_seg_social,1098818.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,inst_seg_social,979835.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,inst_seg_social,825981.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,inst_seg_social,153854.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,inst_seg_social,63103311.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,inst_seg_social,14336135.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,inst_seg_social,179166.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,inst_seg_social,179166.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,inst_seg_social,-3667148.099999994,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,inst_seg_social,78598448.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,inst_seg_social,15808681.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,inst_seg_social,74931300.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,inst_seg_social,4967.099999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,inst_seg_social,-3672115.199999988,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,inst_seg_social,78603415.39999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,inst_seg_social,74931300.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,inst_seg_social,4967.099999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,inst_seg_social,88996611.99999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,inst_seg_social,88996611.99999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,inst_seg_social,1743369.500000015,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,inst_seg_social,90739981.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,inst_seg_social,1743369.500000015,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,inst_seg_social,10393196.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,org_descentralizados,114.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,org_descentralizados,254089.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,org_descentralizados,26338.700000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,org_descentralizados,2335652.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,org_descentralizados,134766.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,org_descentralizados,6883.599999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,org_descentralizados,5717.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,org_descentralizados,3363.6000000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,org_descentralizados,41.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,org_descentralizados,2939.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,org_descentralizados,1377750.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,org_descentralizados,79104.09999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,org_descentralizados,1556630.7000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,org_descentralizados,5417.999999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,org_descentralizados,3308107.5000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,org_descentralizados,2491954.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,org_descentralizados,816111.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,org_descentralizados,5167.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,org_descentralizados,660.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,org_descentralizados,132730.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,org_descentralizados,25738.199999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,org_descentralizados,28.200000000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,org_descentralizados,25766.399999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,org_descentralizados,-328061.6000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,org_descentralizados,3482392.0000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,org_descentralizados,935.5999999999958,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,org_descentralizados,2616195.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,org_descentralizados,3154330.4000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,org_descentralizados,546969.7999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,org_descentralizados,10525.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,org_descentralizados,4808.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,org_descentralizados,2939.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,org_descentralizados,-887560.8999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,org_descentralizados,4042826.9000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,org_descentralizados,3155266.0000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,org_descentralizados,560434.8999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,org_descentralizados,4176569.8000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,org_descentralizados,4174765.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,org_descentralizados,1596695.8000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,org_descentralizados,5771461.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,org_descentralizados,1594891.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,org_descentralizados,133742.89999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,pami_fdos_otros,2344050.6999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,pami_fdos_otros,3.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,pami_fdos_otros,120027.29999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,pami_fdos_otros,132605.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,pami_fdos_otros,4912693.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,pami_fdos_otros,542724.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,1874323.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,pami_fdos_otros,833.8999999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,pami_fdos_otros,295111.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,pami_fdos_otros,7887.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,pami_fdos_otros,8132.200000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,pami_fdos_otros,3823.8999999999996,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,pami_fdos_otros,5078078.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,pami_fdos_otros,7271323.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,pami_fdos_otros,1480415.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,pami_fdos_otros,2095301.9000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,pami_fdos_otros,4671722.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,pami_fdos_otros,2956816.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,pami_fdos_otros,1706773.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,pami_fdos_otros,30148.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,pami_fdos_otros,13664.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,pami_fdos_otros,11010001.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,pami_fdos_otros,470246.39999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,pami_fdos_otros,474070.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,2968648.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,pami_fdos_otros,-951200.3999999985,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,pami_fdos_otros,19307031.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,pami_fdos_otros,9491.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,pami_fdos_otros,7509379.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,pami_fdos_otros,18355831.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,pami_fdos_otros,1368158.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,pami_fdos_otros,489216.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,pami_fdos_otros,194105.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,pami_fdos_otros,-2799084.4999999963,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,pami_fdos_otros,21164406.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,pami_fdos_otros,18365322.200000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,pami_fdos_otros,1857375.2000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,21538523.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,21516262.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,pami_fdos_otros,4358439.400000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,25874702.000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,pami_fdos_otros,4336179.000000004,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,pami_fdos_otros,374116.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,rec_afectados,4700464.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,rec_afectados,2374.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,rec_afectados,12812.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,rec_afectados,140515.30000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,rec_afectados,84519.79999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,rec_afectados,21817.900000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,rec_afectados,1659.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,rec_afectados,8.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,rec_afectados,14268.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,rec_afectados,3927965.6999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,rec_afectados,5198.200000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,rec_afectados,1405686.0999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,rec_afectados,8080.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,rec_afectados,2670398.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,rec_afectados,2199533.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,rec_afectados,470856.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,rec_afectados,1659.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,rec_afectados,3684037.0000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,rec_afectados,2035.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,rec_afectados,1151260.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,rec_afectados,218430.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,rec_afectados,3.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,rec_afectados,232703.19999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,rec_afectados,-2446597.700000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,rec_afectados,7936078.300000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,rec_afectados,2247.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,rec_afectados,4715651.199999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,rec_afectados,5489480.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,rec_afectados,161685.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,rec_afectados,77234.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,rec_afectados,55416.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,rec_afectados,-2683270.200000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,rec_afectados,8174998.500000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,rec_afectados,5491728.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,rec_afectados,238920.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,rec_afectados,8384254.500000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,rec_afectados,8384254.500000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,rec_afectados,1823124.999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,rec_afectados,10207379.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,rec_afectados,1823124.999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,rec_afectados,209256.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,tesoro_nacional,131250.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,tesoro_nacional,37500.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,tesoro_nacional,324.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,tesoro_nacional,27050.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,tesoro_nacional,6762.90000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,tesoro_nacional,646.9000000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,tesoro_nacional,78.69999999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,tesoro_nacional,273429.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,tesoro_nacional,809426.7000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,tesoro_nacional,54118499.400000006,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,tesoro_nacional,208790.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,tesoro_nacional,1495508.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,tesoro_nacional,12207083.699999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,tesoro_nacional,9812302.899999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,tesoro_nacional,2394702.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,tesoro_nacional,12712898.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,tesoro_nacional,48824.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,tesoro_nacional,9319726.000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,tesoro_nacional,1478876.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,tesoro_nacional,5126609.399999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,tesoro_nacional,7414912.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,tesoro_nacional,14186243.400000013,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,tesoro_nacional,41685704.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,tesoro_nacional,1320239.4000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,tesoro_nacional,168750.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,tesoro_nacional,55871947.70000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,tesoro_nacional,204501.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,tesoro_nacional,60953.200000000026,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,tesoro_nacional,54190.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,tesoro_nacional,273429.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,tesoro_nacional,14967598.400000013,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,tesoro_nacional,42224588.699999996,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,tesoro_nacional,57192187.10000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,tesoro_nacional,538884.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,tesoro_nacional,61932934.599999994,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,tesoro_nacional,49220683.199999996,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,tesoro_nacional,8140253.900000013,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,tesoro_nacional,57360937.10000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,tesoro_nacional,-4571997.499999985,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,tesoro_nacional,19708345.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_adm_nacional,8049145.899999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_adm_nacional,133739.09999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_adm_nacional,254089.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_adm_nacional,76651.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_adm_nacional,14795652.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_adm_nacional,275606.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_adm_nacional,118453.79999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,total_adm_nacional,34297.90000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_adm_nacional,5669.900000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,total_adm_nacional,128.39999999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,total_adm_nacional,276369.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,total_adm_nacional,823695.6000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_adm_nacional,84922674.20000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_adm_nacional,48339036.099999994,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_adm_nacional,3250396.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_adm_nacional,2607826.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_adm_nacional,19165424.599999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_adm_nacional,15329771.999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_adm_nacional,3835524.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_adm_nacional,12719725.500000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_adm_nacional,66787348.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_adm_nacional,51520.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_adm_nacional,24939851.700000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_adm_nacional,1902211.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_adm_nacional,5126641.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_adm_nacional,7852548.600000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_adm_nacional,7744436.000000019,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_adm_nacional,131702622.89999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_adm_nacional,1323422.7000000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_adm_nacional,23309277.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_adm_nacional,139447058.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_adm_nacional,918123.9999999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_adm_nacional,148713.50000000006,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_adm_nacional,114415.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_adm_nacional,276369.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_adm_nacional,7724652.100000024,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_adm_nacional,133045829.49999999,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_adm_nacional,140770481.60000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_adm_nacional,1343206.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_adm_nacional,163490370.89999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_adm_nacional,150776315.29999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_adm_nacional,13303444.200000029,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_adm_nacional,164079759.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_adm_nacional,589388.600000029,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_adm_nacional,30444541.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_general,10393196.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_general,133742.89999999997,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_general,374116.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_general,209256.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_general,19708345.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_general,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS GASTOS,- OTROS GASTOS,detalle,total_general,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- OTROS INGRESOS (4),- OTROS INGRESOS (4),detalle,total_general,542724.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,1874323.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_general,275606.4,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_general,119287.69999999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS,. Otras,subdetalle,total_general,329409.80000000005,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_general,13557.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. OTROS GASTOS,. Otros Gastos,subdetalle,total_general,8260.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,. RESTO,. Resto,subdetalle,total_general,276369.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,.. OTRAS,.. Otras,subdetalle,total_general,827519.5000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_general,90000752.50000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_general,55610359.099999994,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_general,4730811.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_general,4703127.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_general,23837146.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_general,18286588.599999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_general,5542297.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_general,12749873.700000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_general,66787348.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_general,65184.799999999996,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_general,35949853.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_general,2372458.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_general,5126641.1,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_general,8326618.9,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,2968648.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_general,6793235.60000002,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_general,151009654.39999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_general,1332913.8000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_general,30818657.7,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_general,157802890.0,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_general,2286282.3,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_general,637930.4000000001,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_general,308520.6,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_general,276369.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_general,4925567.600000028,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_general,154210236.2,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_general,159135803.8,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_general,3200581.8000000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_general,185028893.89999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_general,172292577.89999998,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_general,17661883.60000003,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_general,189954461.5,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_general,4925567.600000033,noviembre_26.xlsx
+2026-11-01,2026,11,acumulado,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_general,30818657.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,inst_seg_social,312024.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,inst_seg_social,1550000.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,inst_seg_social,2464693.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,inst_seg_social,4444926.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,inst_seg_social,7217.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,inst_seg_social,107703.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,inst_seg_social,85191.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,inst_seg_social,71987.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,inst_seg_social,13204.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,inst_seg_social,6095412.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,inst_seg_social,1529290.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,inst_seg_social,9000.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,inst_seg_social,9000.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,inst_seg_social,-694352.4000000004,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,inst_seg_social,7718893.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,inst_seg_social,1862024.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,inst_seg_social,7024541.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,inst_seg_social,1.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,inst_seg_social,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,inst_seg_social,-694354.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,inst_seg_social,7718895.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,inst_seg_social,7024541.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,inst_seg_social,1.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,inst_seg_social,8705278.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,inst_seg_social,8705278.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,inst_seg_social,181286.90000000037,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,inst_seg_social,8886565.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,inst_seg_social,181286.90000000037,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,inst_seg_social,986383.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,org_descentralizados,5.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,org_descentralizados,31591.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,org_descentralizados,1528.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,org_descentralizados,201050.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,org_descentralizados,12339.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,org_descentralizados,770.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,org_descentralizados,330.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,org_descentralizados,453.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,org_descentralizados,5.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,org_descentralizados,141938.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,org_descentralizados,185.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,org_descentralizados,150651.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,org_descentralizados,15.199999999999728,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,org_descentralizados,303921.80000000005,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,org_descentralizados,226783.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,org_descentralizados,77138.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,org_descentralizados,455.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,org_descentralizados,219.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,org_descentralizados,5851.700000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,org_descentralizados,528.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,org_descentralizados,2.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,org_descentralizados,531.4000000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,org_descentralizados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,org_descentralizados,-6454.70000000007,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,org_descentralizados,311803.30000000005,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,org_descentralizados,60.19999999999709,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,org_descentralizados,234176.39999999997,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,org_descentralizados,305348.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,org_descentralizados,47541.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,org_descentralizados,1460.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,org_descentralizados,1130.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,org_descentralizados,5.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,org_descentralizados,-55402.00000000006,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,org_descentralizados,360810.80000000005,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,org_descentralizados,305408.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,org_descentralizados,49007.49999999999,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,org_descentralizados,360816.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,org_descentralizados,360814.10000000003,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,org_descentralizados,178771.09999999992,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,org_descentralizados,539585.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,org_descentralizados,178769.09999999992,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,org_descentralizados,5.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,pami_fdos_otros,225704.09999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,pami_fdos_otros,43530.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,pami_fdos_otros,4474.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,pami_fdos_otros,332778.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,pami_fdos_otros,45142.50000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,134851.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,pami_fdos_otros,27801.699999999997,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,pami_fdos_otros,19.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,pami_fdos_otros,625.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,pami_fdos_otros,469.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,pami_fdos_otros,499133.30000000005,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,pami_fdos_otros,681088.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,pami_fdos_otros,115808.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,pami_fdos_otros,323698.99999999994,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,pami_fdos_otros,438698.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,pami_fdos_otros,273645.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,pami_fdos_otros,164428.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,pami_fdos_otros,496.69999999999993,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,pami_fdos_otros,917649.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,pami_fdos_otros,57586.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,pami_fdos_otros,58056.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,pami_fdos_otros,276220.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,pami_fdos_otros,90981.40000000014,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,pami_fdos_otros,1708742.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,pami_fdos_otros,606487.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,pami_fdos_otros,1799723.7000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,pami_fdos_otros,131825.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,pami_fdos_otros,55213.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,pami_fdos_otros,27411.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,pami_fdos_otros,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,pami_fdos_otros,-96056.69999999995,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,pami_fdos_otros,1895780.4000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,pami_fdos_otros,1799723.7000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,pami_fdos_otros,187038.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,1970902.9000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,1970426.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,pami_fdos_otros,435784.8000000003,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,pami_fdos_otros,2406210.9000000004,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,pami_fdos_otros,435308.00000000023,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,pami_fdos_otros,75122.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,rec_afectados,448655.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,rec_afectados,1205.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,rec_afectados,13759.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,rec_afectados,646.0999999999995,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,rec_afectados,16.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,rec_afectados,0.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,rec_afectados,386.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,rec_afectados,355846.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,rec_afectados,98251.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,rec_afectados,1428.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,rec_afectados,238207.80000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,rec_afectados,197585.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,rec_afectados,40622.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,rec_afectados,16.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,rec_afectados,356907.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,rec_afectados,110484.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,rec_afectados,17336.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,rec_afectados,17722.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,rec_afectados,-254107.90000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,rec_afectados,723393.1000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,rec_afectados,449860.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,rec_afectados,469285.20000000007,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,rec_afectados,11901.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,rec_afectados,4924.799999999999,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,rec_afectados,4278.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,rec_afectados,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,rec_afectados,-270934.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,rec_afectados,740219.6000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,rec_afectados,469285.20000000007,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,rec_afectados,16826.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,rec_afectados,747427.7000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,rec_afectados,747427.7000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,rec_afectados,171718.20000000007,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,rec_afectados,919145.9000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,rec_afectados,171718.20000000007,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,rec_afectados,7208.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,tesoro_nacional,87.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,tesoro_nacional,1.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,tesoro_nacional,60725.59999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,tesoro_nacional,5238960.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,tesoro_nacional,14886.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,tesoro_nacional,231881.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,tesoro_nacional,1183301.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,tesoro_nacional,984440.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,tesoro_nacional,198860.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,tesoro_nacional,1991777.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,tesoro_nacional,4044.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,tesoro_nacional,477764.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,tesoro_nacional,180475.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,tesoro_nacional,500599.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,tesoro_nacional,741800.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,tesoro_nacional,1094858.7999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,tesoro_nacional,4395002.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,tesoro_nacional,61304.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,tesoro_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,tesoro_nacional,5489861.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,tesoro_nacional,4211.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,tesoro_nacional,2055.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,tesoro_nacional,2055.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,tesoro_nacional,1.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,tesoro_nacional,1149894.6999999993,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,tesoro_nacional,4401271.100000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,tesoro_nacional,5551165.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,tesoro_nacional,6268.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,tesoro_nacional,6485100.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,tesoro_nacional,4493323.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,tesoro_nacional,1057842.5999999996,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,tesoro_nacional,5551165.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,tesoro_nacional,-933934.6000000006,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,tesoro_nacional,2083829.2999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_adm_nacional,760679.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_adm_nacional,5.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_adm_nacional,31591.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_adm_nacional,2734.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_adm_nacional,1751050.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_adm_nacional,26185.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_adm_nacional,770.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,total_adm_nacional,976.3999999999994,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_adm_nacional,470.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,total_adm_nacional,0.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,total_adm_nacional,7.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,total_adm_nacional,61111.799999999974,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_adm_nacional,8201438.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_adm_nacional,4445111.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_adm_nacional,271006.49999999994,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_adm_nacional,341029.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_adm_nacional,1810622.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_adm_nacional,1480796.7999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_adm_nacional,329825.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_adm_nacional,1992249.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_adm_nacional,6452319.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_adm_nacional,4264.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_adm_nacional,2123390.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_adm_nacional,207340.90000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_adm_nacional,500601.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_adm_nacional,769054.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_adm_nacional,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_adm_nacional,139943.79999999935,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_adm_nacional,13149093.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_adm_nacional,61364.299999999996,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_adm_nacional,2546061.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_adm_nacional,13289036.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_adm_nacional,63656.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_adm_nacional,8440.599999999999,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_adm_nacional,7464.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_adm_nacional,7.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_adm_nacional,129204.29999999912,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_adm_nacional,13221196.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_adm_nacional,13350401.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_adm_nacional,72103.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_adm_nacional,16298622.600000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_adm_nacional,14306843.4,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_adm_nacional,1589618.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_adm_nacional,15896462.200000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_adm_nacional,-402160.40000000014,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_adm_nacional,3077425.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE INSTITUCIONES DE SEGURIDAD SOCIAL,- De Instituciones de Seguridad Social,detalle,total_general,986383.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE ORGANISMOS DESCENTRALIZADOS,- De Organismos Descentralizados,detalle,total_general,5.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,"- DE PAMI, FDOS. FIDUCIARIOS Y OTROS","- De PAMI, Fdos. Fiduciarios y Otros",detalle,total_general,75122.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DE RECURSOS AFECTADOS,- De Recursos Afectados,detalle,total_general,7208.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- DEL TESORO NACIONAL,- Del Tesoro Nacional,detalle,total_general,2083829.2999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- INGRESOS DE OPERACION,- INGRESOS DE OPERACION,detalle,total_general,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS GASTOS,- OTROS GASTOS,detalle,total_general,0.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- OTROS INGRESOS,- OTROS INGRESOS,detalle,total_general,45142.50000000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),- SUPERAVIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,134851.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,- VENTAS DE BS.Y SERV.DE LAS ADM.PUB.,detalle,total_general,26185.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. AL SECTOR EXTERNO,. Al sector externo,subdetalle,total_general,770.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS,. Otras,subdetalle,total_general,28778.099999999995,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTRAS RENTAS,. Otras Rentas,subdetalle,total_general,489.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. OTROS GASTOS,. Otros Gastos,subdetalle,total_general,625.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,. RESTO,. Resto,subdetalle,total_general,7.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,.. OTRAS,.. Otras,subdetalle,total_general,61581.39999999997,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I1_INGRESOS_TRIBUTARIOS,- INGRESOS IMPOSITIVOS,detalle,total_general,8700572.200000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I2_APORTES_SEG_SOCIAL,- APORTES Y CONTRIB. A LA SEG. SOCIAL,detalle,total_general,5126200.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I3_INGRESOS_NO_TRIBUTARIOS,- INGRESOS NO IMPOSITIVOS,detalle,total_general,386814.99999999994,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I4_RENTAS_PROPIEDAD,- RENTAS DE LA PROPIEDAD NETAS (1),detalle,total_general,664728.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1_CONSUMO_OPERACION,- GASTOS DE CONSUMO Y OPERACION,detalle,total_general,2249321.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1a_REMUNERACIONES,. Remuneraciones,subdetalle,total_general,1754442.2999999998,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II1b_BIENES_SERVICIOS,. Bienes y Servicios,subdetalle,total_general,494253.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II2_INTERESES,- INTERESES Y OTRAS RENTAS DE LA PROP.,detalle,total_general,1992745.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II3_PRESTACIONES_SEG_SOCIAL,- PRESTACIONES DE LA SEGURIDAD SOCIAL,detalle,total_general,6452319.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4_TRANSF_CORRIENTES_GASTO,- TRANSFERENCIAS CORRIENTES,detalle,total_general,4264.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4a_TRANSF_SECTOR_PRIVADO,. Al sector privado,subdetalle,total_general,3041040.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b1_TRANSF_PROVINCIAS_CABA,.. Provincias y CABA,subdetalle,total_general,264927.80000000005,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b2_TRANSF_UNIVERSIDADES,.. Universidades,subdetalle,total_general,500601.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II4b_TRANSF_SECTOR_PUBLICO,. Al sector público,subdetalle,total_general,827110.9,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II5_DEFICIT_EMPRESAS_PUB,- DEFICIT OPERATIVO EMPRESAS PUB. (3),detalle,total_general,276220.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,III_RESULTADO_ECONOMICO,III) RESULT.ECON.: AHORRO/DESAHORRO (I-II),principal,total_general,230925.1999999995,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,II_GASTOS_CORRIENTES,II) GASTOS CORRIENTES,principal,total_general,14857835.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IV_RECURSOS_CAPITAL,IV) RECURSOS DE CAPITAL (4),principal,total_general,61364.299999999996,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,IX_CONTRIBUCIONES_FIGURATIVAS,IX) CONTRIBUCIONES FIGURATIVAS,principal,total_general,3152548.3,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,I_INGRESOS_CORRIENTES,I) INGRESOS CORRIENTES,principal,total_general,15088760.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V1_INV_REAL_DIRECTA,- INVERSION REAL DIRECTA,detalle,total_general,195481.2,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2_TRANSF_CAPITAL,- TRANSFERENCIAS DE CAPITAL,detalle,total_general,63653.7,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V2a_TRANSF_CAPITAL_PROVINCIAS,. A Provincias y CABA,subdetalle,total_general,34875.6,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V3_INV_FINANCIERA,- INVERSION FINANCIERA,detalle,total_general,7.0,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VIII_RESULT_FINANCIERO_ANTES_FIGURAT,VIII) RESULT.FINANC.ANTES DE FIGURAT.(VI-VII),principal,total_general,33147.59999999916,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VII_GASTOS_ANTES_FIGURAT,VII) GASTOS ANTES DE FIGURAT.(II+V),principal,total_general,15116977.200000001,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,VI_INGRESOS_ANTES_FIGURAT,VI) INGRESOS ANTES DE FIGURAT.(I+IV),principal,total_general,15150124.8,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,V_GASTOS_CAPITAL,V) GASTOS DE CAPITAL,principal,total_general,259141.90000000002,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIII_GASTOS_DESPUES_FIGURAT,XIII) GASTOS DESPUES DE FIGURAT.,principal,total_general,18269525.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XII_GASTOS_PRIMARIOS_DESPUES_FIGURAT,XII) GASTOS PRIMARIOS DESPUES DE FIGURAT.,principal,total_general,16277269.5,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XIV_RESULTADO_PRIMARIO,XIV) RESULTADO PRIMARIO  (XI-XII),principal,total_general,2025403.6000000003,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XI_INGRESOS_DESPUES_FIGURAT,XI) INGRESOS DESPUES DE FIGURAT.,principal,total_general,18302673.1,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,XV_RESULTADO_FINANCIERO,XV) RESULTADO FINANCIERO  (XI-XIII),principal,total_general,33147.60000000009,noviembre_26.xlsx
+2026-11-01,2026,11,mensual,X_GASTOS_FIGURATIVOS,X) GASTOS FIGURATIVOS,principal,total_general,3152548.3,noviembre_26.xlsx

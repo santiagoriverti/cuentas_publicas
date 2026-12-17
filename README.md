@@ -185,7 +185,10 @@ En Windows conviene definir `PYTHONUTF8=1` (algunos prints usan caracteres unico
    ```bash
    python scripts/actualizar_ipc.py
    ```
-   Agrega los meses nuevos del Nivel General desde la API de datos.gob.ar. Opcional:
+   Agrega los meses nuevos del Nivel General desde la API de datos.gob.ar; si la API todavia no
+   tiene el ultimo mes, lo toma del CSV oficial del INDEC (`serie_ipc_divisiones.csv`, region
+   Nacional), que tambien completa las divisiones. **Sin el IPC del ultimo mes, el notebook 02 no
+   puede deflactar ese mes.** Opcional:
    `--divisiones RUTA/IPC.xlsx` para completar tambien las divisiones.
    Para el indice macro (notebook 03): `python scripts/actualizar_macro.py` (BCRA, INDEC, datos.gob.ar,
    argentinadatos, Ambito). Metodologia del indice: [`CONTEXTO.md`](CONTEXTO.md) §4b.
@@ -216,9 +219,9 @@ En Windows conviene definir `PYTHONUTF8=1` (algunos prints usan caracteres unico
 
 | Archivo | Descripcion | Registros |
 |---|---|---|
-| `output/aif_consolidado.csv` | AIF mensual/acumulado por subsector institucional | 30.414 |
-| `output/imig_consolidado.csv` | IMIG, detalle funcional (una fuente por mes) | 4.931 |
-| `data/reference/IPC.xlsx` | IPC INDEC nivel general + 12 divisiones, ene-2017 a ago-2026 | 116 meses |
+| `output/aif_consolidado.csv` | AIF mensual/acumulado por subsector institucional | 32.513 |
+| `output/imig_consolidado.csv` | IMIG, detalle funcional (una fuente por mes) | 5.096 |
+| `data/reference/IPC.xlsx` | IPC INDEC nivel general + 12 divisiones, ene-2017 a nov-2026 | 119 meses |
 | `output/indice_macro.csv` | Indice macro mensual: indice, sin fiscal, ancla, rango de sensibilidad y pilares | 272 meses (2004-hoy) |
 | `data/reference/macro_mensual.csv` | Series externas del indice (BCRA, INDEC, datos.gob.ar, argentinadatos, Ambito) | 36 series, 2003-hoy |
 | `data/reference/reservas_pasivos_manual.csv` | Pasivos del BCRA sin serie publica (swap China, REPO, swap EEUU), con fuente | por evento |
